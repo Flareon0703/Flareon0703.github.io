@@ -167,3 +167,13 @@ footer {
 }
 
 footer a { color: var(--text); }
+
+footer p { margin: 4px 0; }
+
+.sync-note {
+  color: var(--muted);
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+section[hidden] { display: none; }

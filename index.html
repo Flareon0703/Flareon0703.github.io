@@ -24,7 +24,7 @@
 
   <section aria-labelledby="games">
     <h2 id="games">Games</h2>
-    <div class="grid">
+    <div class="grid" id="games-grid">
       <article class="card">
         <span class="tag tag-live">Playable</span>
         <h3>POLYFC</h3>
@@ -61,7 +61,7 @@
 
   <section aria-labelledby="learning">
     <h2 id="learning">Learning</h2>
-    <div class="grid">
+    <div class="grid" id="learning-grid">
       <article class="card">
         <span class="tag tag-live">Live site</span>
         <h3>REVIX</h3>
@@ -87,7 +87,7 @@
 
   <section aria-labelledby="tools">
     <h2 id="tools">Tools</h2>
-    <div class="grid">
+    <div class="grid" id="tools-grid">
       <article class="card">
         <span class="tag">Repository</span>
         <h3>Newmen BT Bridge</h3>
@@ -100,10 +100,17 @@
     </div>
   </section>
 
+  <section aria-labelledby="more" id="more-section" hidden>
+    <h2 id="more">More repositories</h2>
+    <div class="grid" id="more-grid"></div>
+  </section>
+
   <footer>
     <p>Made by Flareon0703 &middot; <a href="https://github.com/Flareon0703" rel="noopener">github.com/Flareon0703</a></p>
+    <p id="sync-note" class="sync-note">This list updates from GitHub when the page opens.</p>
   </footer>
 
 </main>
+<script src="app.js"></script>
 </body>
 </html>
